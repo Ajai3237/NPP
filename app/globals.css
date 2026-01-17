@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* slider css */
+@keyframes logo-slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-logo-slide {
+  animation: logo-slide 30s linear infinite;
+}
+ 
+
+/* header  */
+/* globals.css */
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+}
+
+.mobile-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+#home,
+#about,
+#works,
+#faq,
+#contact {
+  scroll-margin-top: 90px;
+}
